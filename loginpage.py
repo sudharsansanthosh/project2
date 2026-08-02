@@ -16,4 +16,4 @@ if len(password) < 8:
     exit()
 
 
-print("Username and Password are valid and correct")
+print("Username and Password are valid")
